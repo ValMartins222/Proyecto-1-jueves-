@@ -1,27 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intereses — Valentina Martins</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
-        <h1> Mi sitio personal </h1>
-       <nav>
+
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">Valentina Martins</a>
+      <nav>
         <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li>Intereses</li>
-            <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="index.html">Inicio</a></li>
+          <li class="active"><span>Intereses</span></li>
+          <li><a href="contacto.html">Contacto</a></li>
         </ul>
-       </nav> 
-    </header>
-    <Main> 
-    </h1>Mis Intereses</h1>
-        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus nostrum in molestiae eius sit labore doloribus nesciunt, consequuntur quisquam a veniam porro. Ea inventore, expedita vel ab porro laboriosam tempora?</p>
-    </Main>
-    <footer>
-Todos los derechos reservados
-    </footer>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <span class="eyebrow">Sobre mí</span>
+      <h1>Mis <em>Intereses</em></h1>
+      <p class="lead">Lo que me mueve, lo que me inspira y lo que me define.</p>
+    </section>
+
+    <p class="interests-body">
+      Me interesa el mundo del marketing y la comunicación creativa, especialmente
+      en lo relacionado con el diseño gráfico, la moda y la creación de contenido
+      visual. Disfruto explorar cómo las ideas pueden transmitirse a través de
+      imágenes, estilos y conceptos que generen impacto y conexión con las personas.
+      Siempre disfruté mucho de hacer manualidades y actividades creativas, ya que
+      me permiten experimentar y desarrollar nuevas formas de expresión.
+    </p>
+
+    <!-- Cards de intereses -->
+    <div class="interest-cards">
+      <div class="icard">
+        <span class="icon">🎨</span>
+        <h3>Diseño Gráfico</h3>
+        <p>Crear piezas visuales que comuniquen de forma clara y estética.</p>
+      </div>
+      <div class="icard">
+        <span class="icon">👗</span>
+        <h3>Moda</h3>
+        <p>La moda como lenguaje visual y medio de expresión personal.</p>
+      </div>
+      <div class="icard">
+        <span class="icon">📸</span>
+        <h3>Contenido Visual</h3>
+        <p>Fotografía, edición y storytelling a través de imágenes.</p>
+      </div>
+      <div class="icard">
+        <span class="icon">✂️</span>
+        <h3>Manualidades</h3>
+        <p>Explorar materiales y técnicas para dar vida a ideas creativas.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <span class="footer-left">Valentina Martins</span>
+      <nav class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <span class="footer-right">© 2026</span>
+    </div>
+  </footer>
+
 </body>
 </html>

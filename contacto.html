@@ -1,28 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — Valentina Martins</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
-        <h1> Mi sitio personal </h1>
-       <nav>
+
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">Valentina Martins</a>
+      <nav>
         <ul>
-            <li><a href="index.html">Inicio</a>
-            </li>
-            <li><a href="intereses.html">Intereses</a>
-            </li>
-            <li>Contacto</li>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="intereses.html">Intereses</a></li>
+          <li class="active"><span>Contacto</span></li>
         </ul>
-       </nav> 
-    </header>
-    <Main> 
-        <h2> Contactame </h2>
-       <a href="mailto:Vmartins@uade.edu.ar">Mandame un mail!</a>
-    <footer>
-Seguime en linkdin: @ValentinaMartins
-    </footer>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <span class="eyebrow">Hablemos</span>
+      <h1><em>Contactame</em></h1>
+      <p class="lead">¿Querés saber más sobre mi trabajo o simplemente charlar? Escribime sin dudarlo.</p>
+    </section>
+
+    <div class="contact-wrap">
+      <p>
+        Podés enviarme un mail directamente o encontrarme en LinkedIn.
+        Respondo a la brevedad 📩
+      </p>
+
+      <a class="contact-link" href="mailto:Vmartins@uade.edu.ar">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+        </svg>
+        Mandame un mail
+      </a>
+
+      <div class="linkedin-note">
+        LinkedIn: @ValentinaMartins
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <span class="footer-left">Valentina Martins</span>
+      <nav class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="intereses.html">Intereses</a>
+      </nav>
+      <span class="footer-right">© 2026</span>
+    </div>
+  </footer>
+
 </body>
 </html>
